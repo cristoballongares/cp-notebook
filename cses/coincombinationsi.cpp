@@ -24,7 +24,7 @@ using vll = vector<ll>;
 #define se second
 
 // mates
-#define MOD 1000000007LL
+#define MOD 1000000007LL // 1e9 + 7
 #define INF 1e18
 
 // debugging
@@ -41,38 +41,30 @@ using vll = vector<ll>;
 
 // -------------------------------------------
 
+void solve(){
+  
+  int n,x; cin>>n>>x;
 
-ll amount(int n){
+  vi coins(n); 
+  for(int &c:coins) cin>>c;
 
-  ll sum = 0;
+  vll dp(x + 1, 0);
+  dp[0] = 1;
+  //
 
-  while(n>0){
+  // por cada moneda
+  for(int &c: coins) {
 
-    sum+=(n%10);
-    n/=10;
+    // probamos cada combinacion
+      for(ll s = c ; s <= x ; s++){
+
+          dp[s] = ( (dp[s] + dp[s - c] ) % MOD );
+
+      }
 
   }
 
-  return sum;
-
-}
-
-void solve(){
-  
-    int l, r; cin>>l>>r;
-
-    ll sol = 0;
-
-    for(int i = l ; i<=r ; i++){
-
-      
-      sol+=(amount(i));
-  
-
-    }
-
-    cout<<sol;
-
+  cout<<dp[x];
 
 }
 
@@ -85,7 +77,7 @@ int main(){
 #endif
     
     int t=1; 
-    cin>>t;
+//    cin>>t;
     while(t--){solve();cout<<'\n';}
 
     return 0;
