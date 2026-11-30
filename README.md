@@ -70,21 +70,48 @@ The script reads this header, so it is important to keep it updated.
 
 ## How to use cpn.sh
 
+`./cpn.sh help` shows all of this. I don't need to write the full path anymore,
+the script builds the path and the URL for me:
+
 ```bash
-./cpn.sh new <path> [url] [tags]   # create a new problem from my template
-./cpn.sh save [-n] [-p]            # write LOG.md and make one commit for each problem
-./cpn.sh hoy                       # show what I did today
-./cpn.sh stats                     # count of problems for each state
+./cpn.sh new cf 2050a "greedy"              # problems/codeforces/2050/a.cpp
+./cpn.sh new ac abc438a                     # problems/atcoder/abc438/a.cpp
+./cpn.sh new cses 1633 dice-combinations    # problems/cses/1633-dice-combinations.cpp
+./cpn.sh new uva 10020 minimal-coverage     # problems/uva/10020-minimal-coverage.cpp
+./cpn.sh new lc 84 largest-rectangle-in-histogram
+./cpn.sh new spoj divsum divisor-summation  # problems/spoj/divsum-divisor-summation.cpp
+./cpn.sh new omegaup "Linda y sus libros"   # problems/omegaup/linda-y-sus-libros.cpp (no URL)
+./cpn.sh new https://codeforces.com/contest/2050/problem/A   # also works with the URL (CF and AtCoder)
+./cpn.sh new contest icpc/mx/2027/1ra a b c d e              # one file for each letter
+./cpn.sh new problems/whatever/x.cpp <url> <tags>            # the long way still works
+
+./cpn.sh ac              # change Estado WIP -> AC of the last WIP file I edited
+./cpn.sh ac <file>       # or of one file in specific
+./cpn.sh save [-n] [-p]  # write LOG.md and make one commit for each problem
+./cpn.sh hoy             # show what I did today
+./cpn.sh stats           # count of problems for each state
 ```
+
+The names are converted to kebab-case automatically ("Dice Combinations" →
+`dice-combinations`), but accents are not removed, so I write them without accents.
+
+### Shortcut so I only write `cpn`
+
+- Git Bash: add this line to `~/.bashrc`
+  ```bash
+  alias cpn='~/Documents/cp-notebook/cpn.sh'
+  ```
+- PowerShell: add this to my profile (`notepad $PROFILE`)
+  ```powershell
+  function cpn { bash ~/Documents/cp-notebook/cpn.sh @args }
+  ```
+
+The script always works from the root of the repo, so I can call it from any folder.
 
 ### My normal workflow
 
-1. Create the problem:
-   ```bash
-   ./cpn.sh new problems/codeforces/2050/a https://codeforces.com/contest/2050/problem/A "math, greedy"
-   ```
-   It starts with `Estado: WIP`.
-2. Solve it. When I get AC, I change the line to `// Estado: AC`.
+1. Create the problem: `cpn new cf 2050a` (it starts with `Estado: WIP` and opens in VS Code).
+2. Solve it. When I get AC: `cpn ac`.
 3. Save everything:
    ```bash
    ./cpn.sh save -n   # first I check what it is going to do
@@ -99,8 +126,8 @@ The script reads this header, so it is important to keep it updated.
   `stats` only sees it after the next `save`.
 - `save` makes one commit **for each file**. For big changes (move folders,
   rename a lot of files) it is better to make one normal `git commit` by hand.
-- On Windows `save` is slow when there are many files (it took more than
-  2 minutes with 120 files). With few files it is fine.
+- `save` is faster now: it reads the headers with pure bash. The slow part is
+  only the commits (one `git commit` for each file).
 - `cpn.sh` must have LF line endings. The `.gitattributes` already forces this,
   so I don't need to worry.
 
