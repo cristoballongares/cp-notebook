@@ -1,6 +1,6 @@
 // Problema: 
 // Estado: AC
-// Tags:
+// Tags: math, pigeonhole principle
 // pense que era geometria
 // PERO ES PRINCIPIO DEL PALOMAR !!! XDDDDDD
 // queremos garantizar un poligono cuyos vertices sean todos del mismo color

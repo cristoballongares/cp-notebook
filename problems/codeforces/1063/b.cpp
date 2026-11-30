@@ -1,6 +1,6 @@
 // Problema: https://codeforces.com/contest/1063/problem/B
 // Estado: AC
-// Tags:
+// Tags: graphs, 0-1 bfs, grid
 // https://codeforces.com/contest/1063/problem/B
 
 #include <bits/stdc++.h>

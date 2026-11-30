@@ -1,6 +1,6 @@
 // Problema: 
 // Estado: AC
-// Tags:
+// Tags: graphs, 0-1 bfs, grid
 #include <bits/stdc++.h>
 using namespace std;
 

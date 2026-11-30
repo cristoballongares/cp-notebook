@@ -1,6 +1,6 @@
 // Problema: https://codeforces.com/gym/106178/problem/F
 // Estado: AC
-// Tags:
+// Tags: number theory, factorization
 // https://codeforces.com/gym/106178/problem/F
 #include<bits/stdc++.h>
 using namespace std;

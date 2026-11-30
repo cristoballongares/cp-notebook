@@ -1,6 +1,6 @@
 // Problema: 
 // Estado: AC
-// Tags:
+// Tags: math, number theory, strings
 #include <bits/stdc++.h>
 using namespace std;
 using ll = unsigned long long;

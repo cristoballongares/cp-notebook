@@ -1,6 +1,6 @@
 // Problema: https://codeforces.com/contest/2196/problem/A
 // Estado: AC
-// Tags:
+// Tags: math, number theory
 //https://codeforces.com/contest/2196/problem/A
 
 #include<bits/stdc++.h>

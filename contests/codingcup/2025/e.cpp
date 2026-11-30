@@ -1,6 +1,6 @@
 // Problema: 
 // Estado: AC
-// Tags:
+// Tags: brute force
 #include<bits/stdc++.h>
 
 using namespace std;

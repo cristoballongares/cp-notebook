@@ -1,6 +1,6 @@
 // Problema: 
 // Estado: AC
-// Tags:
+// Tags: graphs, dfs, grid, connected components
 #include<bits/stdc++.h>
 
 using namespace std;

@@ -1,6 +1,6 @@
 // Problema: https://www.spoj.com/problems/DIVSUM/
 // Estado: AC
-// Tags:
+// Tags: number theory, math
 #include<bits/stdc++.h>
 using namespace std;
 

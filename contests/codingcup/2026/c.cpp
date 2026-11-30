@@ -1,6 +1,6 @@
 // Problema: 
 // Estado: AC
-// Tags:
+// Tags: strings, hashing, sortings
 #include <bits/stdc++.h>
 using namespace std;
 

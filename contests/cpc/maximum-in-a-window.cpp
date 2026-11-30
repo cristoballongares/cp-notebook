@@ -1,6 +1,6 @@
 // Problema: 
 // Estado: AC
-// Tags:
+// Tags: sparse table, sliding window
 #include<bits/stdc++.h>
 using namespace std;
 using ll = long long;

@@ -1,6 +1,6 @@
 // Problema: https://vjudge.net/problem/UVA-410
 // Estado: AC
-// Tags:
+// Tags: greedy, sortings
 #include<bits/stdc++.h>
 using namespace std;
 

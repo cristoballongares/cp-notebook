@@ -1,6 +1,6 @@
 // Problema: https://codeforces.com/contest/580/problem/A
 // Estado: AC
-// Tags:
+// Tags: implementation, dp
 #include <bits/stdc++.h>
 using namespace std;
 

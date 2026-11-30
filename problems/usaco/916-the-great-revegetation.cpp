@@ -1,6 +1,6 @@
 // Problema: https://vjudge.net/problem/USACO-916
 // Estado: AC
-// Tags:
+// Tags: graphs, greedy, coloring
 // https://vjudge.net/problem/USACO-916
 #include<bits/stdc++.h>
 

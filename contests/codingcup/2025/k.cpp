@@ -1,6 +1,6 @@
 // Problema: 
 // Estado: AC
-// Tags:
+// Tags: dp, sortings, lis
 #include <bits/stdc++.h>
 using namespace std;
 

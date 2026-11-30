@@ -1,6 +1,6 @@
 // Problema: https://dmoj.ca/problem/coci15c2p2
 // Estado: AC
-// Tags:
+// Tags: backtracking, brute force
 // https://dmoj.ca/problem/coci15c2p2
 // backtracking!, yei
 

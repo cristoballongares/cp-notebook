@@ -1,6 +1,6 @@
 // Problema: 
 // Estado: AC
-// Tags:
+// Tags: greedy, sortings, interval scheduling
 #include<bits/stdc++.h>
 
 using namespace std;

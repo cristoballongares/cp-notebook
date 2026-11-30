@@ -1,6 +1,6 @@
 // Problema: 
 // Estado: AC
-// Tags:
+// Tags: implementation
 #include <bits/stdc++.h>
 using namespace std;
 

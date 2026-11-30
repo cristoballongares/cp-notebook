@@ -1,6 +1,6 @@
 // Problema: https://codeforces.com/contest/948/problem/D
 // Estado: AC
-// Tags:
+// Tags: sliding window, two pointers, hashing
 #include<bits/stdc++.h>
 
 using namespace std;

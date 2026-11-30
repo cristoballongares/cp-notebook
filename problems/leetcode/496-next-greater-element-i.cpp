@@ -1,6 +1,6 @@
 // Problema: https://leetcode.com/problems/next-greater-element-i/
 // Estado: AC
-// Tags:
+// Tags: monotonic stack, hashing
 #include<bits/stdc++.h>
 
 using namespace std;

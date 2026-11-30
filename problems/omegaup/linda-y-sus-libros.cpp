@@ -1,6 +1,6 @@
 // Problema: https://omegaup.com/arena/problem/Linda-y-sus-libros
 // Estado: AC
-// Tags:
+// Tags: priority queue, sortings
 #include<bits/stdc++.h>
 // https://omegaup.com/arena/problem/Linda-y-sus-libros
 using namespace std;

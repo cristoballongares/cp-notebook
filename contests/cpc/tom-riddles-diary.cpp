@@ -1,6 +1,6 @@
 // Problema: 
 // Estado: AC
-// Tags:
+// Tags: strings, data structures
 #include <bits/stdc++.h>
 using namespace std;
 

@@ -1,6 +1,6 @@
 // Problema: https://omegaup.com/arena/problem/Samuel-y-los-Hamsters
 // Estado: AC
-// Tags:
+// Tags: binary search, greedy
 // https://omegaup.com/arena/problem/Samuel-y-los-Hamsters?fromLogin
 #include <bits/stdc++.h>
 using namespace std;

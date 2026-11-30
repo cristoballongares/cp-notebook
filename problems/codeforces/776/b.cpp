@@ -1,6 +1,6 @@
 // Problema: https://codeforces.com/contest/776/problem/B
 // Estado: AC
-// Tags:
+// Tags: number theory, sieve, constructive
 #include<bits/stdc++.h>
 using namespace std;
 using ll = long long;

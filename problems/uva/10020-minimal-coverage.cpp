@@ -1,6 +1,6 @@
 // Problema: https://vjudge.net/problem/UVA-10020
 // Estado: AC
-// Tags:
+// Tags: greedy, sortings, interval covering
 // https://vjudge.net/problem/UVA-10020
 #include<bits/stdc++.h>
 using namespace std;

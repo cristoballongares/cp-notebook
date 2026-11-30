@@ -1,6 +1,6 @@
 // Problema: 
-// Estado: AC
-// Tags:
+// Estado: WIP
+// Tags: dp
 // parece greedy
 // durante z dias, que jercicio hago cada dia?
 // cuando descanso?

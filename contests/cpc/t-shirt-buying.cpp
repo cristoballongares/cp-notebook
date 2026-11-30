@@ -1,6 +1,6 @@
 // Problema: 
-// Estado: AC
-// Tags:
+// Estado: WIP
+// Tags: data structures, priority queue
 #include <bits/stdc++.h>
 using namespace std;
 

@@ -1,6 +1,6 @@
-// Problema: 
+// Problema: https://www.spoj.com/problems/HISTOGRA/
 // Estado: AC
-// Tags:
+// Tags: monotonic stack
 #include<bits/stdc++.h>
 
 using namespace std;

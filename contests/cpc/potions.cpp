@@ -1,6 +1,6 @@
 // Problema: 
 // Estado: AC
-// Tags:
+// Tags: greedy, priority queue
 #include<bits/stdc++.h>
 using namespace std;
 using ll = long long;

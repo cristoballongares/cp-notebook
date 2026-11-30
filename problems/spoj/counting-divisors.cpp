@@ -1,6 +1,6 @@
 // Problema: 
 // Estado: AC
-// Tags:
+// Tags: number theory, math
 #include<bits/stdc++.h>
 using namespace std;
 

@@ -1,6 +1,6 @@
 // Problema: 
 // Estado: AC
-// Tags:
+// Tags: fenwick tree, data structures, hashing
 #include<bits/stdc++.h>
 
 using namespace std;

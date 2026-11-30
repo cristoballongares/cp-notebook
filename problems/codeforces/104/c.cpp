@@ -1,6 +1,6 @@
 // Problema: https://codeforces.com/contest/104/problem/C
 // Estado: AC
-// Tags:
+// Tags: graphs, dfs, cycles
 // https://codeforces.com/problemset/problem/104/C
 #include <bits/stdc++.h>
 using namespace std;

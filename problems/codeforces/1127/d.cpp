@@ -1,6 +1,6 @@
 // Problema: https://codeforces.com/contest/1127/problem/D
 // Estado: AC
-// Tags:
+// Tags: constructive, math
 #include <bits/stdc++.h>
 using namespace std;
 

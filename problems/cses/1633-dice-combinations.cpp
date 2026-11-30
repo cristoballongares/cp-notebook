@@ -1,6 +1,6 @@
 // Problema: https://cses.fi/problemset/task/1633
 // Estado: AC
-// Tags:
+// Tags: dp
 #include <bits/stdc++.h>
 using namespace std;
 

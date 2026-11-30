@@ -1,6 +1,6 @@
 // Problema: https://atcoder.jp/contests/abc438/tasks/abc438_a
 // Estado: AC
-// Tags:
+// Tags: math
 #include<bits/stdc++.h>
 using namespace std;
 

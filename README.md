@@ -1,92 +1,134 @@
-# Competitive Programming Notebook
+# My CP Notebook
 
-Mi colección personal de soluciones de programación competitiva: biblioteca de
-algoritmos reutilizables, práctica por juez y concursos/simulacros.
+This is my personal notebook for competitive programming. I keep here all the
+problems that I solve, my library of algorithms and the contests where I
+participate. I write this README mostly for me, so I don't forget how I
+organized everything and how to use my script.
 
-## Estructura
+## How the repo is organized
 
 ```
-library/                 Algoritmos y estructuras de datos reutilizables
-├── plantilla.cpp        Plantilla base para cada solución (la usa cpn new)
-├── cheatsheet.tex/.pdf  Hoja de referencia para concursos
-├── ds/                  Estructuras de datos (sparse table, pila monótona, ...)
-├── graphs/              Grafos (recorridos, ...)
-├── math/                Teoría de números (criba, SPF, exponenciación modular, ...)
-├── dp/                  Programación dinámica
-├── strings/             Cadenas
-└── misc/                Lo que no encaja en otra categoría
-
-problems/<juez>/         Práctica suelta, una carpeta por juez
-├── codeforces/  atcoder/  cses/  uva/  spoj/
-└── omegaup/  leetcode/  usaco/  coci/
-
-contests/                Concursos y simulacros (soluciones, PDFs y notas)
-├── icpc/                p. ej. icpc/mx/2026/2da/, icpc/latam/2025/
-├── codingcup/           p. ej. codingcup/2026/problemas/*.pdf
-├── cpc/                 Prácticas del club (p6/, p11/, ...)
-└── simulaciones/        p. ej. simulaciones/codefem-2026/
-
-cpn.sh                   Script de ayuda (ver abajo)
-LOG.md                   Registro diario, generado por cpn save
+library/      my reusable code (algorithms and data structures)
+problems/     practice problems, one folder for each judge
+contests/     real contests and simulations (with PDFs and notes)
+cpn.sh        my helper script
+LOG.md        my daily log (the script creates it, I don't edit it by hand)
+pruebas/      trash code for testing things (it is ignored by git)
 ```
 
-## Convenciones de nombres
+### library/
 
-- Todo en **minúsculas**, palabras separadas por **guiones**, sin acentos ni espacios.
-- Si el juez tiene ID, el nombre **empieza con él**:
+- `plantilla.cpp` is my template. `cpn new` copies it for every new problem.
+- `cheatsheet.tex` / `cheatsheet.pdf` is my cheatsheet for contests.
+- Topics: `ds/` (sparse table, monotonic stack), `graphs/` (traversals),
+  `math/` (sieve, SPF, factorization, modular power), `misc/`.
+- `dp/` and `strings/` are still empty. I need to fill them.
+- Files in library don't have the header (Problema / Estado / Tags).
 
-  | Juez       | Formato                            | Ejemplo                                      |
-  |------------|------------------------------------|----------------------------------------------|
-  | Codeforces | `codeforces/<contest>/<letra>.cpp` | `problems/codeforces/580/a.cpp`              |
-  | AtCoder    | `atcoder/<concurso>/<letra>.cpp`   | `problems/atcoder/abc438/a.cpp`              |
-  | CSES       | `cses/<id>-<nombre>.cpp`           | `problems/cses/1633-dice-combinations.cpp`   |
-  | UVa        | `uva/<id>-<nombre>.cpp`            | `problems/uva/10020-minimal-coverage.cpp`    |
-  | LeetCode   | `leetcode/<id>-<nombre>.cpp`       | `problems/leetcode/84-largest-rectangle-in-histogram.cpp` |
-  | SPOJ       | `spoj/<código>-<nombre>.cpp`       | `problems/spoj/divsum-divisor-summation.cpp` |
+### problems/
 
-- Si no se conoce el ID, se usa solo el nombre en kebab-case.
-- Una segunda versión del mismo problema lleva el sufijo `-v2`.
-- En concursos, cada problema se nombra con su letra (`a.cpp`, `b.cpp`, ...).
-- Las notas van en Markdown (`notas.md`).
+One folder for each judge: `codeforces`, `atcoder`, `cses`, `uva`, `spoj`,
+`omegaup`, `leetcode`, `usaco`, `coci`.
 
-### Encabezado de cada solución
+### contests/
 
-Todo `.cpp` de `problems/` y `contests/` empieza así (los de `library/` no):
+- `icpc/` → `mx/2026/` (2da fecha, repechaje) and `latam/2025/`
+- `codingcup/` → `2025/`, `2026/` (with the statements in `problemas/`) and `practica/`
+- `cpc/` → the practices of the club (`p6/`, `p11/` and some loose problems)
+- `simulaciones/` → for example `codefem-2026/` (it has my `notas.md`)
+
+## Naming rules (I must follow them!)
+
+- Everything in lowercase, words separated with `-`, no accents, no spaces.
+- If the judge has an ID, the name starts with the ID:
+  - Codeforces: `problems/codeforces/<contest>/<letter>.cpp` → `codeforces/580/a.cpp`
+  - AtCoder: `problems/atcoder/<contest>/<letter>.cpp` → `atcoder/abc438/a.cpp`
+  - CSES: `problems/cses/<id>-<name>.cpp` → `cses/1633-dice-combinations.cpp`
+  - UVa: `problems/uva/<id>-<name>.cpp` → `uva/10020-minimal-coverage.cpp`
+  - LeetCode: `problems/leetcode/<id>-<name>.cpp` → `leetcode/84-largest-rectangle-in-histogram.cpp`
+  - SPOJ: `problems/spoj/<code>-<name>.cpp` → `spoj/divsum-divisor-summation.cpp`
+- If I don't know the ID, I just use the name in kebab-case.
+- In contests, each problem is only its letter: `a.cpp`, `b.cpp`...
+- Notes are always in Markdown (`notas.md`), not `.txt`.
+
+## The header
+
+Every solution in `problems/` and `contests/` starts like this:
 
 ```cpp
 // Problema: https://codeforces.com/contest/1062/problem/A
-// Estado: AC          (AC | WA | TLE | MLE | RE | CE | WIP)
-// Tags: dp, greedy
+// Estado: AC
+// Tags: implementation, math
 ```
 
-`cpn save` lee estos campos para generar `LOG.md` y los mensajes de commit.
+- **Estado** can be `AC`, `WA`, `TLE`, `MLE`, `RE`, `CE` or `WIP`.
+  When I don't finish a problem, I leave it in `WIP`. Don't lie with `AC`!
+- **Tags** are in English, like the tags of Codeforces (`dp`, `greedy`,
+  `binary search`, `graphs`, `bitmasks`...).
 
-## cpn.sh
+The script reads this header, so it is important to keep it updated.
+
+## How to use cpn.sh
 
 ```bash
-./cpn.sh new <ruta> [url] [tags]   # crea un problema desde library/plantilla.cpp
-./cpn.sh save [-p] [-n]            # registra en LOG.md y hace un commit por problema
-./cpn.sh hoy                       # muestra lo registrado hoy
-./cpn.sh stats                     # total de problemas por estado
+./cpn.sh new <path> [url] [tags]   # create a new problem from my template
+./cpn.sh save [-n] [-p]            # write LOG.md and make one commit for each problem
+./cpn.sh hoy                       # show what I did today
+./cpn.sh stats                     # count of problems for each state
 ```
 
-- **new**: crea el archivo con el encabezado (estado inicial `WIP`) y la
-  plantilla. Si no se da extensión, usa `.cpp`. No sobrescribe archivos existentes.
+### My normal workflow
 
-  ```bash
-  ./cpn.sh new problems/codeforces/2050/a https://codeforces.com/contest/2050/problem/A "math, greedy"
-  ```
+1. Create the problem:
+   ```bash
+   ./cpn.sh new problems/codeforces/2050/a https://codeforces.com/contest/2050/problem/A "math, greedy"
+   ```
+   It starts with `Estado: WIP`.
+2. Solve it. When I get AC, I change the line to `// Estado: AC`.
+3. Save everything:
+   ```bash
+   ./cpn.sh save -n   # first I check what it is going to do
+   ./cpn.sh save -p   # then I do it for real and push
+   ```
+4. At the end of the day, `./cpn.sh hoy` to see my progress.
 
-- **save**: recorre los cambios pendientes; por cada solución agrega una línea
-  a `LOG.md` y hace un commit con su estado. Lo que no es solución (PDFs,
-  notas, etc.) va en un solo commit de apoyo. Ignora `library/` y `pruebas/`.
-  - `-n` simulación: muestra lo que haría sin modificar nada.
-  - `-p` hace `git push` al terminar.
-- **hoy**: imprime la sección de hoy de `LOG.md`.
-- **stats**: días con actividad y conteo de registros por estado.
+### Things to remember
 
-## Qué no se versiona
+- `save -n` doesn't change anything, it only shows. Use it first always.
+- `stats` counts from `LOG.md`, not from the headers. So if I change a header,
+  `stats` only sees it after the next `save`.
+- `save` makes one commit **for each file**. For big changes (move folders,
+  rename a lot of files) it is better to make one normal `git commit` by hand.
+- On Windows `save` is slow when there are many files (it took more than
+  2 minutes with 120 files). With few files it is fine.
+- `cpn.sh` must have LF line endings. The `.gitattributes` already forces this,
+  so I don't need to worry.
 
-Ver `.gitignore`: binarios compilados, casos de prueba autogenerados
-(CompetiTest / CPH), archivos de editor, artefactos de LaTeX y la carpeta
-`pruebas/` para código desechable.
+## What git ignores
+
+Look at `.gitignore`. Basically: compiled binaries, `.exe`, the test cases of
+CompetiTest/CPH (`*_input0.txt`, `.cph/`), editor files, LaTeX garbage
+(`.aux`, `.toc`...) and the `pruebas/` folder.
+
+## TODO (things that I still need to do)
+
+- [ ] Find the IDs of these problems:
+  - `problems/codeforces/xd.cpp`
+  - `problems/codeforces/a.cpp` (it is only the template, maybe I delete it)
+  - `problems/atcoder/sinnombre.cpp`
+  - `problems/uva/demanding-dilemma.cpp` (I think it is 11550)
+  - `problems/uva/distributing-ballot-boxes.cpp` (I think it is 12390)
+  - `problems/spoj/counting-divisors.cpp`
+  - `problems/usaco/maximum-distance.cpp`
+  - `problems/omegaup/`: `esta-linea-no-tiene-fin`, `fulanito`,
+    `inventario-de-minecraft`, `periodo-pisano`
+- [ ] Finish the problems in `WIP`:
+  - `problems/cses/1637-removing-digits.cpp`: the code is pasted two times, delete the second copy
+  - `problems/codeforces/151/c.cpp`: only the beginning, it doesn't compile
+  - `contests/cpc/t-shirt-buying.cpp`: incomplete, it doesn't compile
+  - `problems/leetcode/503-next-greater-element-ii.cpp`: only reads the input
+  - `contests/simulaciones/codefem-2026/c.cpp`: only comments ("it is DP")
+  - `contests/cpc/strip.cpp` and `contests/cpc/goblins.cpp`: remove the debug prints
+- [ ] Put code in `library/dp/` and `library/strings/`.
+- [ ] Move good code from my solutions to `library/` (for example the 0-1 BFS,
+      the Fenwick tree of codefem, the monotonic stack).

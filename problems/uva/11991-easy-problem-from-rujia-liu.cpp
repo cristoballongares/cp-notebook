@@ -1,6 +1,6 @@
 // Problema: https://vjudge.net/problem/UVA-11991
 // Estado: AC
-// Tags:
+// Tags: data structures, implementation
 #include<bits/stdc++.h>
 using namespace std;
 

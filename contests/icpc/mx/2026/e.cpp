@@ -1,6 +1,6 @@
 // Problema: 
 // Estado: AC
-// Tags:
+// Tags: number theory, sieve, sortings
 #include <bits/stdc++.h>
 using namespace std;
 

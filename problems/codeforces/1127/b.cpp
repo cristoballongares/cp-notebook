@@ -1,6 +1,6 @@
 // Problema: https://codeforces.com/contest/1127/problem/B
 // Estado: AC
-// Tags:
+// Tags: dp, greedy
 #include <bits/stdc++.h>
 using namespace std;
 

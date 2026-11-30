@@ -1,6 +1,6 @@
 // Problema: https://vjudge.net/problem/UVA-11292
 // Estado: AC
-// Tags:
+// Tags: greedy, sortings
 #include<bits/stdc++.h>
 using namespace std;
 using ll = long long;

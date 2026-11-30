@@ -1,6 +1,6 @@
 // Problema: https://www.spoj.com/problems/LASTDIG/
 // Estado: AC
-// Tags:
+// Tags: math, binary exponentiation
 #include<bits/stdc++.h>
 using namespace std;
 

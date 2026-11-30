@@ -1,6 +1,6 @@
 // Problema: https://leetcode.com/problems/largest-rectangle-in-histogram/
 // Estado: AC
-// Tags:
+// Tags: monotonic stack
 #include<bits/stdc++.h>
 
 using namespace std;

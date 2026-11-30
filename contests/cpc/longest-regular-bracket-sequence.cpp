@@ -1,6 +1,6 @@
 // Problema: 
 // Estado: AC
-// Tags:
+// Tags: stack, strings
 #include<bits/stdc++.h>
 using namespace std;
 using ll = long long;

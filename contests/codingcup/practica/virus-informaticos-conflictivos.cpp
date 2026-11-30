@@ -1,6 +1,6 @@
 // Problema: 
 // Estado: AC
-// Tags:
+// Tags: sliding window, two pointers
 #include <bits/stdc++.h>
 using namespace std;
 

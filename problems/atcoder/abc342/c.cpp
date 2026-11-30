@@ -1,6 +1,6 @@
 // Problema: https://atcoder.jp/contests/abc342/tasks/abc342_c
 // Estado: AC
-// Tags:
+// Tags: strings, implementation
 #include<bits/stdc++.h>
 
 using namespace std;

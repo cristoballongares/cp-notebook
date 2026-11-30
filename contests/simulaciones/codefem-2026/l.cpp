@@ -1,6 +1,6 @@
 // Problema: 
 // Estado: AC
-// Tags:
+// Tags: strings, brute force, implementation
 #include <bits/stdc++.h>
 
 using namespace std;

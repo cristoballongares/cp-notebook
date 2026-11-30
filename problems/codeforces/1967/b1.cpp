@@ -1,6 +1,6 @@
 // Problema: https://codeforces.com/contest/1967/problem/B1
 // Estado: AC
-// Tags:
+// Tags: math, number theory, brute force
 #include<bits/stdc++.h>
 using namespace std;
 using ll = long long;

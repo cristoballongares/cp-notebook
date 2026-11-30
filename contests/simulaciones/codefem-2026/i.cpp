@@ -1,6 +1,6 @@
 // Problema: 
 // Estado: AC
-// Tags:
+// Tags: combinatorics, modular inverse, math
 // combinatoria
 // resolvi un problema bastante similar en la icpc mx 2026 primera fecha :p
 //

@@ -1,6 +1,6 @@
 // Problema: 
 // Estado: AC
-// Tags:
+// Tags: binary search, sortings, greedy
 #include <bits/stdc++.h>
 using namespace std;
 

@@ -1,6 +1,6 @@
 // Problema: https://cses.fi/problemset/task/1638
 // Estado: AC
-// Tags:
+// Tags: dp, grid
 #include <bits/stdc++.h>
 using namespace std;
 

@@ -1,6 +1,6 @@
 // Problema: https://codeforces.com/contest/1062/problem/A
 // Estado: AC
-// Tags:
+// Tags: implementation, math
 #include<bits/stdc++.h>
 
 using namespace std;

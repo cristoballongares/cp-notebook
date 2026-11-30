@@ -1,6 +1,6 @@
 // Problema: 
 // Estado: AC
-// Tags:
+// Tags: graphs, dfs, connected components, constructive
 #include<bits/stdc++.h>
 
 using namespace std;

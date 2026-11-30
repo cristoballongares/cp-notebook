@@ -1,6 +1,6 @@
 // Problema: https://codeforces.com/contest/1062/problem/C
 // Estado: AC
-// Tags:
+// Tags: sortings, math
 #include<bits/stdc++.h>
 
 using namespace std;

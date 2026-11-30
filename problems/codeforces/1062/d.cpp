@@ -1,6 +1,6 @@
 // Problema: https://codeforces.com/contest/1062/problem/D
 // Estado: AC
-// Tags:
+// Tags: number theory, brute force
 #include <bits/stdc++.h>
 using namespace std;
 

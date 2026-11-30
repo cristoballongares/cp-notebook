@@ -1,6 +1,6 @@
 // Problema: 
 // Estado: AC
-// Tags:
+// Tags: math, implementation, number bases
 #include <bits/stdc++.h>
 using namespace std;
 

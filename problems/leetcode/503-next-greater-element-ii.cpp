@@ -1,6 +1,6 @@
 // Problema: https://leetcode.com/problems/next-greater-element-ii/
-// Estado: AC
-// Tags:
+// Estado: WIP
+// Tags: monotonic stack
 #include<bits/stdc++.h>
 
 using namespace std;

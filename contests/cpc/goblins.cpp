@@ -1,6 +1,6 @@
 // Problema: 
-// Estado: AC
-// Tags:
+// Estado: WIP
+// Tags: data structures, deque, implementation
 #include<bits/stdc++.h>
 using namespace std;
 using ll = long long;

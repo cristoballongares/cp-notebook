@@ -1,6 +1,6 @@
 // Problema: https://cses.fi/problemset/task/2428
 // Estado: AC
-// Tags:
+// Tags: two pointers, sliding window
 #include<bits/stdc++.h>
 using namespace std;
 using ll = long long;

@@ -1,6 +1,6 @@
 // Problema: https://dmoj.ca/problem/coci15c2p2
 // Estado: AC
-// Tags:
+// Tags: bitmasks, brute force
 #include<bits/stdc++.h>
 using namespace std;
 

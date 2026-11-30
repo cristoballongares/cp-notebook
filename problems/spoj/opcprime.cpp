@@ -1,6 +1,6 @@
 // Problema: https://www.spoj.com/problems/OPCPRIME/
 // Estado: AC
-// Tags:
+// Tags: number theory, factorization
 // https://www.spoj.com/problems/OPCPRIME/en/
 #include<bits/stdc++.h>
 using namespace std;

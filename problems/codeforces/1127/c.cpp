@@ -1,6 +1,6 @@
 // Problema: https://codeforces.com/contest/1127/problem/C
 // Estado: AC
-// Tags:
+// Tags: binary search, constructive, greedy
 #include <bits/stdc++.h>
 using namespace std;
 

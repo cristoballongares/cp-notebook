@@ -1,6 +1,6 @@
 // Problema: 
 // Estado: AC
-// Tags:
+// Tags: geometry, brute force
 #include <bits/stdc++.h>
 using namespace std;
 

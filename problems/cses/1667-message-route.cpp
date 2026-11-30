@@ -1,6 +1,6 @@
 // Problema: https://cses.fi/problemset/task/1667
 // Estado: AC
-// Tags:
+// Tags: graphs, bfs, shortest paths
 #include<bits/stdc++.h>
 using namespace std;
 using ll = long long;
