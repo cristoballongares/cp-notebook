@@ -1,0 +1,77 @@
+# ============================================================
+#  .gitignore para un notebook de programación competitiva
+# ============================================================
+
+# --- Binarios sin extensión (g++ sol.cpp -o sol) -------------
+# Ignora todo archivo sin punto en el nombre...
+*
+# ...pero no los que tienen extensión ni las carpetas
+!*.*
+!*/
+# Excepciones de archivos sin extensión que sí quieres subir
+!LICENSE
+!Makefile
+
+# --- Binarios / objetos de compilación -----------------------
+*.exe
+*.out
+*.o
+*.obj
+*.ilk
+*.pdb
+*.stackdump
+*.dSYM/
+*.class
+__pycache__/
+*.pyc
+
+# --- Casos de prueba autogenerados ---------------------------
+# CompetiTest / Competitive Companion
+*_input[0-9]*.txt
+*_output[0-9]*.txt
+CompetiTestTestcases*
+# CPH (Competitive Programming Helper, VS Code)
+.cph/
+*.prob
+# Archivos de E/S local (freopen de la plantilla)
+input.txt
+output.txt
+in.txt
+out.txt
+*.in
+*.ans
+
+# --- Editores / IDEs / herramientas --------------------------
+.vscode/
+.idea/
+.codewhale/
+*.swp
+*.swo
+*~
+.cache/
+compile_commands.json
+
+# --- Sistema operativo ---------------------------------------
+.DS_Store
+Thumbs.db
+desktop.ini
+*Zone.Identifier
+
+# --- LaTeX (cheatsheet) — se sube el .tex y el .pdf ----------
+*.aux
+*.log
+*.toc
+*.fls
+*.fdb_latexmk
+*.synctex.gz
+*.nav
+*.snm
+*.bbl
+*.blg
+*.bcf
+*.run.xml
+*.xdv
+
+# --- Carpeta de pruebas desechables --------------------------
+pruebas/
+scratch/

@@ -1,0 +1,8 @@
+# Normaliza finales de línea en el repo (LF dentro de git)
+* text=auto
+
+# Los scripts de bash siempre con LF, aunque core.autocrlf=true
+*.sh text eol=lf
+
+# Binarios: no tocar
+*.pdf binary
