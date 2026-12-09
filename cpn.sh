@@ -37,6 +37,7 @@ cpn - ayudante para el cp-notebook
   cpn new <ruta> [url] [tags]           forma larga (como antes)
 
   cpn ac [archivo]      Cambia 'Estado: WIP' a AC (sin archivo: el WIP modificado más reciente)
+  cpn ac -c [archivo]   AC + commit + push (todo en uno, más rápido)
   cpn save [-n] [-p]    Registra en LOG.md y hace un commit por problema
                           -n  simulación: muestra lo que haría, sin cambiar nada
                           -p  hace push al terminar
@@ -206,7 +207,11 @@ abrir() {
 }
 
 cmd_ac() {
-  local f="${1:-}"
+  local commit=0 f="${1:-}"
+
+  # Opción -c para AC + commit todo en uno
+  if [[ "$f" == "-c" ]]; then commit=1; f="${2:-}"; fi
+
   if [[ -z "$f" ]]; then
     # El archivo en WIP modificado más recientemente
     local e st cand best="" best_t=0 t
@@ -231,7 +236,22 @@ cmd_ac() {
   # -b: modo binario, conserva los finales de línea CRLF en Windows
   sed -b -i -E '1,15s#^([[:space:]]*//[[:space:]]*Estado[[:space:]]*:[[:space:]]*)[A-Za-z]+#\1AC#' "$f"
   echo "AC: $f"
-  echo "Ahora: cpn save -p"
+
+  if (( commit )); then
+    # AC + commit + push todo en uno
+    nombre="${f%.*}"
+    git add "$f"
+    if git commit -q -m "ac: $nombre"; then
+      echo "Commit creado."
+      if git push 2>/dev/null; then
+        echo "✓ Push completado."
+      else
+        echo "⚠️  Error en push. Commit guardado localmente. Ejecuta: git push"
+      fi
+    fi
+  else
+    echo "Ahora: cpn save -p  (o  cpn ac -c para todo en uno)"
+  fi
 }
 
 asegurar_log() {
@@ -253,6 +273,11 @@ cmd_save() {
       *) echo "Opción no válida. Uso: cpn save [-p] [-n]"; exit 1 ;;
     esac
   done
+
+  # Asegura que git usa credential helper (evita pedir contraseña cada vez)
+  if [[ -z "$(git config credential.helper)" ]]; then
+    git config --global credential.helper manager-core 2>/dev/null || git config --global credential.helper cache
+  fi
 
   # 1. Clasificar los cambios pendientes en soluciones y archivos de apoyo
   local -a fuentes=() otros=()
@@ -333,10 +358,14 @@ Enunciado: $url}" -- "$f" "$LOG"
   if (( dry )); then return; fi
   if (( push )); then
     echo "Haciendo push..."
-    git push
-    echo "Push completado."
+    if git push 2>/dev/null; then
+      echo "Push completado."
+    else
+      echo "⚠️  Error en push. Los commits están guardados localmente."
+      echo "   Ejecuta: git push"
+    fi
   else
-    echo "Los commits están listos. Ejecuta 'git push' para subirlos."
+    echo "Los commits están listos. Ejecuta: git push"
   fi
 }
 
