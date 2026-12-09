@@ -1,0 +1,11 @@
+# Registro diario de problemas
+
+Este archivo lo genera automáticamente `cpn save`.
+
+## 2026-12-08
+
+- [AC] Aceptado: [`problems/cses/1754-coin-piles`](problems/cses/1754-coin-piles.cpp) (primer intento) | [Enunciado](https://cses.fi/problemset/task/1754)
+- [AC] Aceptado: [`problems/cses/1754-coin-piles`](problems/cses/1754-coin-piles.cpp) (primer intento) | [Enunciado](https://cses.fi/problemset/task/1754)
+- [AC] Aceptado: [`problems/cses/1754-coin-piles`](problems/cses/1754-coin-piles.cpp) (primer intento) | [Enunciado](https://cses.fi/problemset/task/1754)
+- [AC] Aceptado: [`problems/cses/1754-coin-piles`](problems/cses/1754-coin-piles.cpp) (primer intento) | [Enunciado](https://cses.fi/problemset/task/1754)
+- [AC] Aceptado: [`problems/cses/1754-coin-piles`](problems/cses/1754-coin-piles.cpp) (primer intento) | [Enunciado](https://cses.fi/problemset/task/1754)
