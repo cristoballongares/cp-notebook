@@ -10,3 +10,7 @@ Este archivo lo genera automáticamente `cpn save`.
 - [AC] Aceptado: [`problems/cses/1754-coin-piles`](problems/cses/1754-coin-piles.cpp) (primer intento) | [Enunciado](https://cses.fi/problemset/task/1754)
 - [AC] Aceptado: [`problems/cses/1754-coin-piles`](problems/cses/1754-coin-piles.cpp) (primer intento) | [Enunciado](https://cses.fi/problemset/task/1754)
 - [AC] Aceptado: [`problems/cses/1617-bit-strings`](problems/cses/1617-bit-strings.cpp) (primer intento) | [Enunciado](https://cses.fi/problemset/task/1617)
+
+## 2026-12-09
+
+- [AC] Aceptado: [`problems/cses/1071-number-spiral`](problems/cses/1071-number-spiral.cpp) (primer intento) | [Enunciado](https://cses.fi/problemset/task/1071)
