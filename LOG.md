@@ -18,3 +18,4 @@ Este archivo lo genera automáticamente `cpn save`.
 ## 2026-12-10
 
 - [WIP] En progreso: [`problems/cpc/p-e54c`](problems/cpc/p-e54c.cpp) (primer intento)
+- [AC] Aceptado: [`problems/cses/1713-counting-divisors`](problems/cses/1713-counting-divisors.cpp) (primer intento) | [Enunciado](https://cses.fi/problemset/task/1713)
