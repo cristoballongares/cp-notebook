@@ -110,6 +110,11 @@ The names are converted to kebab-case automatically ("Dice Combinations" →
 
 The script always works from the root of the repo, so I can call it from any folder.
 
+**On Windows?** See [SETUP-WINDOWS.md](SETUP-WINDOWS.md) for:
+- Fast Git credential caching (no more login prompts)
+- PowerShell alias for `cpn` command
+- Disabling slow VS Code Server downloads
+
 ### My normal workflow (optimized)
 
 **Fast path (most of the time):**

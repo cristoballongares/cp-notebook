@@ -43,6 +43,9 @@ cpn - ayudante para el cp-notebook
   cpn hoy               Muestra lo registrado hoy en LOG.md
   cpn stats             Muestra el total de problemas por estado
 
+  VARIABLE DE ENTORNO:
+  CPN_OPEN=1            Abre en VS Code al crear problema: CPN_OPEN=1 cpn new cf 2050a
+
   Los nombres se pasan a kebab-case solos: "Dice Combinations" -> dice-combinations
 EOF
 }
@@ -198,11 +201,14 @@ cmd_new() {
   abrir
 }
 
-# Abre en VS Code lo que se acaba de crear (si 'code' existe)
+# Abre en VS Code lo que se acaba de crear (si 'code' existe y CPN_OPEN=1)
 abrir() {
   (( ${#CREADOS[@]} )) || return 0
   echo "Cuando lo resuelvas: cpn ac"
-  command -v code >/dev/null && code "${CREADOS[@]}" || true
+  # Solo abre si lo pides explícitamente: CPN_OPEN=1 cpn new cf 2050a
+  if [[ "${CPN_OPEN:-0}" == "1" ]]; then
+    command -v code >/dev/null && code "${CREADOS[@]}" || true
+  fi
 }
 
 cmd_ac() {
