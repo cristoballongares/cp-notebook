@@ -14,3 +14,7 @@ Este archivo lo genera automáticamente `cpn save`.
 ## 2026-12-09
 
 - [AC] Aceptado: [`problems/cses/1071-number-spiral`](problems/cses/1071-number-spiral.cpp) (primer intento) | [Enunciado](https://cses.fi/problemset/task/1071)
+
+## 2026-12-10
+
+- [WIP] En progreso: [`problems/cpc/p-e54c`](problems/cpc/p-e54c.cpp) (primer intento)
