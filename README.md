@@ -87,7 +87,9 @@ the script builds the path and the URL for me:
 
 ./cpn.sh ac              # change Estado WIP -> AC of the last WIP file I edited
 ./cpn.sh ac <file>       # or of one file in specific
-./cpn.sh save [-n] [-p]  # write LOG.md and make one commit for each problem
+./cpn.sh ac -c [file]    # AC + commit + push (all in one, faster)
+./cpn.sh save [-n]       # write LOG.md, commit and push (auto) for each problem
+                         # -n: simulation mode (shows what it would do)
 ./cpn.sh hoy             # show what I did today
 ./cpn.sh stats           # count of problems for each state
 ```
@@ -108,14 +110,20 @@ The names are converted to kebab-case automatically ("Dice Combinations" →
 
 The script always works from the root of the repo, so I can call it from any folder.
 
-### My normal workflow
+### My normal workflow (optimized)
 
-1. Create the problem: `cpn new cf 2050a` (it starts with `Estado: WIP` and opens in VS Code).
-2. Solve it. When I get AC: `cpn ac`.
+**Fast path (most of the time):**
+1. Create: `cpn new cf 2050a` (starts with `Estado: WIP`, opens in VS Code)
+2. Solve it
+3. Mark as AC: `cpn ac -c` (AC + commit + push all in one)
+
+**Or slower path (if you want to check first):**
+1. Create: `cpn new cf 2050a`
+2. Solve it. When I get AC: `cpn ac`
 3. Save everything:
    ```bash
-   ./cpn.sh save -n   # first I check what it is going to do
-   ./cpn.sh save -p   # then I do it for real and push
+   ./cpn.sh save -n   # first check what it will do
+   ./cpn.sh save      # then do it (auto-push now)
    ```
 4. At the end of the day, `./cpn.sh hoy` to see my progress.
 
@@ -126,10 +134,15 @@ The script always works from the root of the repo, so I can call it from any fol
   `stats` only sees it after the next `save`.
 - `save` makes one commit **for each file**. For big changes (move folders,
   rename a lot of files) it is better to make one normal `git commit` by hand.
-- `save` is faster now: it reads the headers with pure bash. The slow part is
-  only the commits (one `git commit` for each file).
-- `cpn.sh` must have LF line endings. The `.gitattributes` already forces this,
-  so I don't need to worry.
+- `save` now auto-pushes by default (removed the need for `-p`). It's faster.
+- `save` is fast: it reads headers with pure bash. The slow part is git commits.
+- `cpn.sh` must have LF line endings. The `.gitattributes` already forces this.
+- **Git Credential Caching**: First time you push, you'll be asked for credentials.
+  After that, Git Credential Manager will cache them (no login every time).
+  If you're still getting login prompts, run:
+  ```bash
+  git config --global credential.helper manager-core
+  ```
 
 ## What git ignores
 

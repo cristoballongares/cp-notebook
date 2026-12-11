@@ -38,9 +38,8 @@ cpn - ayudante para el cp-notebook
 
   cpn ac [archivo]      Cambia 'Estado: WIP' a AC (sin archivo: el WIP modificado más reciente)
   cpn ac -c [archivo]   AC + commit + push (todo en uno, más rápido)
-  cpn save [-n] [-p]    Registra en LOG.md y hace un commit por problema
+  cpn save [-n]         Registra en LOG.md, hace commits y push (automático)
                           -n  simulación: muestra lo que haría, sin cambiar nada
-                          -p  hace push al terminar
   cpn hoy               Muestra lo registrado hoy en LOG.md
   cpn stats             Muestra el total de problemas por estado
 
@@ -265,17 +264,18 @@ asegurar_log() {
 }
 
 cmd_save() {
-  local push=0 dry=0
-  while getopts "pn" o; do
+  local push=1 dry=0
+  while getopts "np" o; do
     case $o in
-      p) push=1 ;;
       n) dry=1 ;;
-      *) echo "Opción no válida. Uso: cpn save [-p] [-n]"; exit 1 ;;
+      p) push=1 ;;
+      *) echo "Opción no válida. Uso: cpn save [-n]"; exit 1 ;;
     esac
   done
 
   # Asegura que git usa credential helper (evita pedir contraseña cada vez)
-  if [[ -z "$(git config credential.helper)" ]]; then
+  local helper="$(git config credential.helper)"
+  if [[ "$helper" != *"manager"* && "$helper" != *"cache"* ]]; then
     git config --global credential.helper manager-core 2>/dev/null || git config --global credential.helper cache
   fi
 
