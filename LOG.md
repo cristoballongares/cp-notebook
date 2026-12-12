@@ -19,3 +19,7 @@ Este archivo lo genera automáticamente `cpn save`.
 
 - [WIP] En progreso: [`problems/cpc/p-e54c`](problems/cpc/p-e54c.cpp) (primer intento)
 - [AC] Aceptado: [`problems/cses/1713-counting-divisors`](problems/cses/1713-counting-divisors.cpp) (primer intento) | [Enunciado](https://cses.fi/problemset/task/1713)
+
+## 2026-12-11
+
+- [AC] Aceptado: [`problems/cses/1068-weird-algorithm`](problems/cses/1068-weird-algorithm.cpp) (primer intento) | [Enunciado](https://cses.fi/problemset/task/1068)
