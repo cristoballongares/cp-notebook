@@ -27,3 +27,7 @@ Este archivo lo genera automáticamente `cpn save`.
 ## 2026-12-12
 
 - [AC] Aceptado: [`problems/cses/1623-apple-divsion`](problems/cses/1623-apple-divsion.cpp) (primer intento) | Tags: Complete Search, Bitmask | [Enunciado](https://cses.fi/problemset/task/1623)
+
+## 2026-12-14
+
+- [AC] Aceptado: [`problems/potd/deliv-e-droid`](problems/potd/deliv-e-droid.cpp) (primer intento) | Tags: ez
