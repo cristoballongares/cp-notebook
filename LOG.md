@@ -31,3 +31,4 @@ Este archivo lo genera automáticamente `cpn save`.
 ## 2026-12-14
 
 - [AC] Aceptado: [`problems/potd/deliv-e-droid`](problems/potd/deliv-e-droid.cpp) (primer intento) | Tags: ez
+- [AC] Aceptado: [`problems/potd/irreducible-anagrams`](problems/potd/irreducible-anagrams.cpp) (primer intento)
