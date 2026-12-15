@@ -32,3 +32,4 @@ Este archivo lo genera automáticamente `cpn save`.
 
 - [AC] Aceptado: [`problems/potd/deliv-e-droid`](problems/potd/deliv-e-droid.cpp) (primer intento) | Tags: ez
 - [AC] Aceptado: [`problems/potd/irreducible-anagrams`](problems/potd/irreducible-anagrams.cpp) (primer intento)
+- [AC] Aceptado: [`problems/potd/maximum-value`](problems/potd/maximum-value.cpp) (primer intento)
