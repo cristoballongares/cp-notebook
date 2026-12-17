@@ -33,3 +33,7 @@ Este archivo lo genera automáticamente `cpn save`.
 - [AC] Aceptado: [`problems/potd/deliv-e-droid`](problems/potd/deliv-e-droid.cpp) (primer intento) | Tags: ez
 - [AC] Aceptado: [`problems/potd/irreducible-anagrams`](problems/potd/irreducible-anagrams.cpp) (primer intento)
 - [AC] Aceptado: [`problems/potd/maximum-value`](problems/potd/maximum-value.cpp) (primer intento)
+
+## 2026-12-16
+
+- [AC] Aceptado: [`contests/icpc/mx/2026/2da/b`](contests/icpc/mx/2026/2da/b.cpp) (primer intento) | [Enunciado](Bad LaTeX)
