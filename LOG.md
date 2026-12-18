@@ -37,3 +37,7 @@ Este archivo lo genera automáticamente `cpn save`.
 ## 2026-12-16
 
 - [AC] Aceptado: [`contests/icpc/mx/2026/2da/b`](contests/icpc/mx/2026/2da/b.cpp) (primer intento) | [Enunciado](Bad LaTeX)
+
+## 2026-12-17
+
+- [AC] Aceptado: [`problems/codeforces/20/a`](problems/codeforces/20/a.cpp) (primer intento) | [Enunciado](https://codeforces.com/contest/20/problem/A)
