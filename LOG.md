@@ -41,3 +41,7 @@ Este archivo lo genera automáticamente `cpn save`.
 ## 2026-12-17
 
 - [AC] Aceptado: [`problems/codeforces/20/a`](problems/codeforces/20/a.cpp) (primer intento) | [Enunciado](https://codeforces.com/contest/20/problem/A)
+
+## 2026-12-18
+
+- [WIP] En progreso: [`problems/codeforces/1194/c`](problems/codeforces/1194/c.cpp) (primer intento) | [Enunciado](https://codeforces.com/contest/1194/problem/C)
