@@ -46,3 +46,4 @@ Este archivo lo genera automáticamente `cpn save`.
 
 - [WIP] En progreso: [`problems/codeforces/1194/c`](problems/codeforces/1194/c.cpp) (primer intento) | [Enunciado](https://codeforces.com/contest/1194/problem/C)
 - [AC] Aceptado: [`problems/codeforces/143/b`](problems/codeforces/143/b.cpp) (primer intento) | [Enunciado](https://codeforces.com/contest/143/problem/B)
+- [AC] Aceptado: [`problems/codeforces/4/c`](problems/codeforces/4/c.cpp) (primer intento) | [Enunciado](https://codeforces.com/contest/4/problem/C)
