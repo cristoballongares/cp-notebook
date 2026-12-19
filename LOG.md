@@ -45,3 +45,4 @@ Este archivo lo genera automáticamente `cpn save`.
 ## 2026-12-18
 
 - [WIP] En progreso: [`problems/codeforces/1194/c`](problems/codeforces/1194/c.cpp) (primer intento) | [Enunciado](https://codeforces.com/contest/1194/problem/C)
+- [AC] Aceptado: [`problems/codeforces/143/b`](problems/codeforces/143/b.cpp) (primer intento) | [Enunciado](https://codeforces.com/contest/143/problem/B)
