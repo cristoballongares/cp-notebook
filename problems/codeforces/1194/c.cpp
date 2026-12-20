@@ -1,5 +1,5 @@
 // Problema: https://codeforces.com/contest/1194/problem/C
-// Estado: WIP
+// Estado: AC
 // Tags: 
 // Fecha: 2026-12-18
 
@@ -49,50 +49,50 @@ using vll = vector<ll>;
 void solve(){
     string s,t,p; cin>>s>>t>>p;
 
-    int t_total = 0;
-
-    if(s == t){
-        cout<<"YES"; return ;
-    }
+    // two pointers?
+    // verificar que s sea substring de t, apoyandonos de p con los caracteres que hagan falta
 
     map<char,int> need;
-    map<char,int> actual;
+    map<char,int> have;
 
-    for(char &x:p) actual[x]++;
-    for(char &x:t){
-        
-        need[x]++;
-        t_total += x;
+    for(char &x:t) need[x]++;
+    for(char &x:p) have[x]++;
 
-    }
-    
-    int total = 0;
-    for(char &x:s) total+=x;
-
-    int i;
+    int i = 0;
 
     while( i < sz(t)){
 
-        char x = t[i];
+        char a, b;
+    
+        b = t[i];
 
-        if( i < sz(s)){
-            if(s[i] != t[i]){
+        if( i < sz(s) ) a = s[i];
+        else a = ' ';
 
-                if( actual[x] > 0){
-                    actual[x]--;
-                    total+=x;
-                }
+        if(  a!=b ){
 
+            if( have[b] > 0 ){
+
+                have[b]--;
+                if( i < sz(s) ) s.insert( s.begin() + i, b );
+                else            s.pb(b);
+
+            } else {
+            
+                cout<<"NO"; return ;
+            
             }
-        } else {
-
-            if( actual[x] > 0 && need[x])
 
         }
 
+        i++;
+
     }
-    
-    cout<<(total == t_total ? "YES" : "NO");
+
+    // cout<<s<<'\t';
+
+    cout<< ( s == t ? "YES":"NO");
+
 
 }
 
