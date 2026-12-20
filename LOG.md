@@ -53,3 +53,4 @@ Este archivo lo genera automáticamente `cpn save`.
 
 - [AC] Aceptado: [`problems/atcoder/abc342/c`](problems/atcoder/abc342/c.cpp) (reintento) | Tags: strings, implementation | [Enunciado](https://atcoder.jp/contests/abc342/tasks/abc342_c)
 - [AC] Aceptado: [`problems/codeforces/1194/c`](problems/codeforces/1194/c.cpp) (reintento) | [Enunciado](https://codeforces.com/contest/1194/problem/C)
+- [AC] Aceptado: [`problems/codeforces/151/b`](problems/codeforces/151/b.cpp) (primer intento) | [Enunciado](https://codeforces.com/contest/151/problem/B)
