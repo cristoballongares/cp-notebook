@@ -56,3 +56,7 @@ Este archivo lo genera automáticamente `cpn save`.
 - [AC] Aceptado: [`problems/codeforces/151/b`](problems/codeforces/151/b.cpp) (primer intento) | [Enunciado](https://codeforces.com/contest/151/problem/B)
 - [AC] Aceptado: [`problems/codeforces/591/b`](problems/codeforces/591/b.cpp) (primer intento) | [Enunciado](https://codeforces.com/contest/591/problem/B)
 - [WIP] En progreso: [`problems/codeforces/66/c`](problems/codeforces/66/c.cpp) (primer intento) | Tags: grafos con string!? | [Enunciado](https://codeforces.com/contest/66/problem/C)
+
+## 2026-12-22
+
+- [WIP] En progreso: [`problems/codeforces/66/c`](problems/codeforces/66/c.cpp) (reintento) | Tags: grafos con string!? | [Enunciado](https://codeforces.com/contest/66/problem/C)

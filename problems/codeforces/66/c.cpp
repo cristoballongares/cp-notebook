@@ -133,7 +133,7 @@ void solve(){
 
             for( auto&y: adj[u] ) q.push(y);
 
-
+            
         }
 
         cout<<'\n';
