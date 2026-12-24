@@ -1,6 +1,6 @@
 // Problema: https://codeforces.com/contest/66/problem/C
-// Estado: WIP
-// Tags: grafos con string!?
+// Estado: AC
+// Tags: strings, graphs
 // Fecha: 2026-12-19
 
 #include <bits/stdc++.h>
@@ -49,102 +49,59 @@ using vll = vector<ll>;
 
 void solve(){
  
-    map<string,vector<string>> adj;
-    map<string,string> parent;
-    map<string,int> count_files;
+    map<string, set<string>> adj;
+    map<string, int> count_files;
     unordered_set<string> folders;
 
     string s; 
     
-    while(cin>>s){
-    
-        string folderName = {};
+    while(cin >> s){
+        string curr_path = s.substr(0, 2);
+        string p = "";
 
-        // diskName
-        int i;
+        forr(i, 3, sz(s)){
+            if(s[i] == '\\'){
+                string folder = s.substr(0, i);
+                folders.insert(folder);
 
-        string aux = {};
-
-        string p = {};
-
-        int level = 1;
-
-        forr(i,3, sz(s) ){
-
-            char x = s[i];
-
-            if( x == '\\' ) {
-
-                // folderName+depth+disk
-                aux += ( level + '0');
-                aux+= s[0];
-                folders.insert(aux);
-                
-                if(!sz(p)){
-
-                    p = aux;
-                    aux = {};
-                    level++;
-                    continue;
-                    // es el primer folder
-                } else {
-
-                    aux+=p;
-                    adj[p].pb(aux);
-                    p = aux;
-                    aux = {};
-
+                if(!p.empty()){
+                    adj[p].insert(folder);
                 }
+                p = folder;
+            }
+        }
 
-                level++;
-                aux = {};
-            
-            } else {
-                
-                aux+=x;
+        count_files[p]++;
+    }
 
+    int mx_files = 0, mx_folders = 0;
+
+    for(const auto &x : folders){
+        int tam = 0;
+        int files = 0;
+
+        queue<string> q; q.push(x);
+        
+        while(!q.empty()){
+
+            string u = q.front();
+            q.pop();
+
+            tam += sz(adj[u]);
+            files += count_files[u];
+
+            for(const auto &y : adj[u]){
+                q.push(y);
             }
 
         }
 
-        // fileName
-        count_files[p]++; 
-
-    } // fin while
+        mx_files = max(mx_files, files);
+        mx_folders = max(mx_folders, tam);
     
- 
-    int mx_files = 0 , mx_folders = 0;
-
-    for(auto &x:folders){
-
-        int tam = 0;
-        int files = 0;
-        queue<string> q;
-        q.push(x);
-        
-        while(!q.empty()){
-
-            string u = q.back();
-
-            cout<<"->"<<u<<' ';
-
-            tam += sz( adj[u] ); q.pop();
-            files += count_files[u];
-
-            for( auto&y: adj[u] ) q.push(y);
-
-            
-        }
-
-        cout<<'\n';
-
-        mx_files = max(mx_files,files);
-        mx_folders = max(tam,mx_folders);
-
     }
 
-    cout<<mx_folders<<' '<<mx_files<<'\n';
-
+    cout<<mx_folders<< ' ' <<mx_files;
 
 }
 
