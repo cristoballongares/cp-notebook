@@ -68,3 +68,4 @@ Este archivo lo genera automáticamente `cpn save`.
 - [WIP] En progreso: [`problems/codeforces/466/a`](problems/codeforces/466/a.cpp) (reintento) | [Enunciado](https://codeforces.com/contest/466/problem/A)
 - [AC] Aceptado: [`problems/atcoder/dp1/a`](problems/atcoder/dp1/a.cpp) (primer intento) | Tags: dp | [Enunciado](https://atcoder.jp/contests/dp/tasks/dp_a)
 - [AC] Aceptado: [`problems/atcoder/dp1/b`](problems/atcoder/dp1/b.cpp) (primer intento) | Tags: dp | [Enunciado](https://atcoder.jp/contests/dp/tasks/dp_b)
+- [AC] Aceptado: [`problems/codeforces/698/a`](problems/codeforces/698/a.cpp) (primer intento) | Tags: dp | [Enunciado](https://codeforces.com/problemset/problem/698/A)
