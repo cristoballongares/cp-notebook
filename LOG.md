@@ -70,3 +70,4 @@ Este archivo lo genera automáticamente `cpn save`.
 - [AC] Aceptado: [`problems/atcoder/dp1/b`](problems/atcoder/dp1/b.cpp) (primer intento) | Tags: dp | [Enunciado](https://atcoder.jp/contests/dp/tasks/dp_b)
 - [AC] Aceptado: [`problems/codeforces/698/a`](problems/codeforces/698/a.cpp) (primer intento) | Tags: dp | [Enunciado](https://codeforces.com/problemset/problem/698/A)
 - [WIP] En progreso: [`problems/potd/list-to-9`](problems/potd/list-to-9.cpp) (primer intento)
+- [WIP] En progreso: [`problems/potd/to-become-max`](problems/potd/to-become-max.cpp) (primer intento)
