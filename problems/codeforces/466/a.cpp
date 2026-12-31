@@ -65,7 +65,7 @@ int main(){
 #endif
     
     int t=1; 
-    cin>>t;
+    //cin>>t;
     while(t--){solve();cout<<'\n';}
 
     return 0;
